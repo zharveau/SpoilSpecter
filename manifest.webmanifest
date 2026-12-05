@@ -1,0 +1,15 @@
+{
+  "name": "SpoilSpecter",
+  "short_name": "SpoilSpecter",
+  "description": "Track what's in your fridge, use it before it expires, and give away what you can't finish.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F7F1",
+  "theme_color": "#426D5E",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
